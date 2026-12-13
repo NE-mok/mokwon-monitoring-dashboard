@@ -1,0 +1,53 @@
+# EarthVibe 2.5 — daily-records.js 자동 갱신
+# 매일 00:07(KST)쯤 USGS 피드를 받아 전날을 23:59:59 기준으로 확정하고 daily-records.js를 커밋한다.
+# 비밀값을 쓰지 않는다. 커밋 권한은 GitHub가 실행마다 주는 GITHUB_TOKEN으로 받는다.
+name: Update daily-records.js
+
+on:
+  schedule:
+    - cron: '7 15 * * *'   # 15:07 UTC = 다음 날 00:07 KST (GitHub 사정으로 몇 분~수십 분 늦을 수 있음)
+  workflow_dispatch:        # Actions 탭에서 [Run workflow]로 직접 실행
+
+permissions:
+  contents: write   # daily-records.js 커밋
+  pages: write      # 커밋 뒤 GitHub Pages 다시 빌드 요청
+
+concurrency:
+  group: daily-records
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: USGS 피드로 daily-records.js 갱신
+        run: node scripts/update-daily-records.mjs
+
+      - name: 바뀐 내용 커밋
+        id: commit
+        run: |
+          if git diff --quiet -- daily-records.js && git ls-files --error-unmatch daily-records.js >/dev/null 2>&1; then
+            echo "바뀐 내용이 없습니다."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add daily-records.js
+          git commit -m "daily-records: $(TZ=Asia/Seoul date +%F) 자동 갱신"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: GitHub Pages 다시 빌드 요청
+        if: steps.commit.outputs.changed == 'true'
+        continue-on-error: true   # Pages를 브랜치에서 배포하지 않는 경우 등에는 건너뛰어도 된다
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent
