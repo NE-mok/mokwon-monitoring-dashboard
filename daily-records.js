@@ -4,7 +4,7 @@ window.T04_PRESERVED = {
   "signal_id": "usgs-m25-kst-today-count",
   "record_timezone": "Asia/Seoul",
   "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_week.geojson",
-  "exported_at": "2026-12-13T15:00:28.913Z",
+  "exported_at": "2026-12-13T15:16:05.024Z",
   "daily_readings": [
     {
       "record_id": "live-usgs-m25-kst-today-count-2026-12-13",
@@ -540,26 +540,26 @@ window.T04_PRESERVED = {
       "record_date": "2026-12-14",
       "normalized_value": 0,
       "unit": "건",
-      "first_fetched_at": "2026-12-13T15:00:21.768Z",
-      "last_fetched_at": "2026-12-13T15:00:21.768Z",
+      "first_fetched_at": "2026-12-13T15:16:05.024Z",
+      "last_fetched_at": "2026-12-13T15:16:05.024Z",
       "reading": {
         "signal_id": "usgs-m25-kst-today-count",
         "normalized_value": 0,
         "unit": "건",
         "source_name": "USGS Earthquake Hazards Program · M2.5+ Earthquakes, Past 7 Days",
         "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_week.geojson",
-        "source_time": "2026-12-13T14:59:57.000Z",
-        "fetched_at": "2026-12-13T15:00:21.768Z",
+        "source_time": "2026-12-13T15:15:17.000Z",
+        "fetched_at": "2026-12-13T15:16:05.024Z",
         "record_timezone": "Asia/Seoul",
         "record_date": "2026-12-14"
       },
       "evidence": {
         "rule": "features with properties.time in [00:00 KST of record_date, fetched_at]",
         "window_start": "2026-12-13T15:00:00.000Z",
-        "window_end": "2026-12-13T15:00:21.768Z",
+        "window_end": "2026-12-13T15:16:05.024Z",
         "matched_ids": [],
         "raw_metadata": {
-          "generated": 1797173997000,
+          "generated": 1797174917000,
           "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_week.geojson",
           "title": "USGS Magnitude 2.5+ Earthquakes, Past Week",
           "status": 200,
@@ -568,7 +568,7 @@ window.T04_PRESERVED = {
         },
         "features_length": 427,
         "raw_bytes": 303819,
-        "raw_sha256": "833055c7efe0ee1cf55b0624a633ca40f9eeb0fa3b77b91a6fa510c170172fbc"
+        "raw_sha256": "f4107fbc55ffce3d6426ff822686c33cfdb02ed2e1d96d8988b67f207f4aacf2"
       }
     }
   ]
