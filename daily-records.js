@@ -4,7 +4,7 @@ window.T04_PRESERVED = {
   "signal_id": "usgs-m25-kst-today-count",
   "record_timezone": "Asia/Seoul",
   "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_week.geojson",
-  "exported_at": "2026-12-13T15:16:05.024Z",
+  "exported_at": "2026-12-15T11:56:53.111Z",
   "daily_readings": [
     {
       "record_id": "live-usgs-m25-kst-today-count-2026-12-13",
@@ -538,37 +538,621 @@ window.T04_PRESERVED = {
       "record_id": "live-usgs-m25-kst-today-count-2026-12-14",
       "signal_id": "usgs-m25-kst-today-count",
       "record_date": "2026-12-14",
-      "normalized_value": 0,
+      "normalized_value": 57,
       "unit": "건",
-      "first_fetched_at": "2026-12-13T15:16:05.024Z",
-      "last_fetched_at": "2026-12-13T15:16:05.024Z",
+      "first_fetched_at": null,
+      "last_fetched_at": "2026-12-14T14:59:59.000Z",
+      "finalized": true,
       "reading": {
         "signal_id": "usgs-m25-kst-today-count",
-        "normalized_value": 0,
+        "normalized_value": 57,
         "unit": "건",
         "source_name": "USGS Earthquake Hazards Program · M2.5+ Earthquakes, Past 7 Days",
         "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_week.geojson",
-        "source_time": "2026-12-13T15:15:17.000Z",
-        "fetched_at": "2026-12-13T15:16:05.024Z",
+        "source_time": "2026-12-15T11:56:35.000Z",
+        "fetched_at": "2026-12-14T14:59:59.000Z",
         "record_timezone": "Asia/Seoul",
         "record_date": "2026-12-14"
       },
       "evidence": {
-        "rule": "features with properties.time in [00:00 KST of record_date, fetched_at]",
+        "rule": "features with properties.time in [00:00:00, 23:59:59.999] KST of record_date",
         "window_start": "2026-12-13T15:00:00.000Z",
-        "window_end": "2026-12-13T15:16:05.024Z",
-        "matched_ids": [],
+        "window_end": "2026-12-14T14:59:59.000Z",
+        "finalized_at": "2026-12-15T11:56:53.111Z",
+        "events": [
+          {
+            "t": 1797260004640,
+            "id": "us7000u64g",
+            "mag": 5.2,
+            "place": "103 km SE of Vilyuchinsk, Russia",
+            "lon": 159.511,
+            "lat": 52.29
+          },
+          {
+            "t": 1797259903247,
+            "id": "aka2026ysbiiu",
+            "mag": 2.9,
+            "place": "190 km S of False Pass, Alaska",
+            "lon": -163.06,
+            "lat": 53.152
+          },
+          {
+            "t": 1797249362310,
+            "id": "aka2026yrvmai",
+            "mag": 2.5,
+            "place": "97 km SE of False Pass, Alaska",
+            "lon": -162.476,
+            "lat": 54.169
+          },
+          {
+            "t": 1797248148987,
+            "id": "aka2026yruuue",
+            "mag": 3.4,
+            "place": "159 km SE of Atka, Alaska",
+            "lon": -172.728,
+            "lat": 51.096
+          },
+          {
+            "t": 1797247816630,
+            "id": "aka2026yrupqv",
+            "mag": 2.5,
+            "place": "94 km SE of False Pass, Alaska",
+            "lon": -162.51,
+            "lat": 54.183
+          },
+          {
+            "t": 1797247674364,
+            "id": "aka2026yrunos",
+            "mag": 2.7,
+            "place": "77 km S of Nikolski, Alaska",
+            "lon": -168.91,
+            "lat": 52.242
+          },
+          {
+            "t": 1797246405530,
+            "id": "us7000u642",
+            "mag": 4.6,
+            "place": "31 km NNW of Bima, Indonesia",
+            "lon": 118.591,
+            "lat": -8.21
+          },
+          {
+            "t": 1797244586934,
+            "id": "aka2026yrsvbb",
+            "mag": 2.5,
+            "place": "22 km ENE of Nelson Lagoon, Alaska",
+            "lon": -160.879,
+            "lat": 56.082
+          },
+          {
+            "t": 1797242903499,
+            "id": "us7000u63y",
+            "mag": 5.7,
+            "place": "46 km ENE of Ossora, Russia",
+            "lon": 163.827,
+            "lat": 59.407
+          },
+          {
+            "t": 1797242093618,
+            "id": "aka2026yrrlcj",
+            "mag": 2.5,
+            "place": "72 km E of Nikolski, Alaska",
+            "lon": -167.804,
+            "lat": 52.824
+          },
+          {
+            "t": 1797238838951,
+            "id": "us7000u63t",
+            "mag": 4.8,
+            "place": "Carlsberg Ridge",
+            "lon": 67.232,
+            "lat": 0.386
+          },
+          {
+            "t": 1797238597070,
+            "id": "us7000u63r",
+            "mag": 4.8,
+            "place": "211 km SSE of Tateyama, Japan",
+            "lon": 140.837,
+            "lat": 33.258
+          },
+          {
+            "t": 1797238189409,
+            "id": "us7000u63p",
+            "mag": 4.6,
+            "place": "45 km W of San Agustín de Valle Fértil, Argentina",
+            "lon": -67.947,
+            "lat": -30.632
+          },
+          {
+            "t": 1797236428738,
+            "id": "aka2026yrohei",
+            "mag": 3.7,
+            "place": "77 km ESE of Egegik, Alaska",
+            "lon": -156.174,
+            "lat": 57.933
+          },
+          {
+            "t": 1797231712067,
+            "id": "us7000u63h",
+            "mag": 4.5,
+            "place": "98 km NW of Amagi, Japan",
+            "lon": 128.092,
+            "lat": 28.341
+          },
+          {
+            "t": 1797230489746,
+            "id": "us7000u63f",
+            "mag": 4.9,
+            "place": "236 km E of Inhambane, Mozambique",
+            "lon": 37.705,
+            "lat": -23.966
+          },
+          {
+            "t": 1797229103575,
+            "id": "us7000u63e",
+            "mag": 4,
+            "place": "176 km W of Port McNeill, Canada",
+            "lon": -129.574,
+            "lat": 50.74
+          },
+          {
+            "t": 1797228693163,
+            "id": "aka2026yrjzqc",
+            "mag": 2.7,
+            "place": "237 km WSW of Adak, Alaska",
+            "lon": 179.991,
+            "lat": 51.469
+          },
+          {
+            "t": 1797224158474,
+            "id": "us7000u639",
+            "mag": 5.1,
+            "place": "108 km WNW of Gizo, Solomon Islands",
+            "lon": 156.015,
+            "lat": -7.576
+          },
+          {
+            "t": 1797224124436,
+            "id": "aka2026yrhliy",
+            "mag": 2.8,
+            "place": "234 km WSW of Adak, Alaska",
+            "lon": -179.972,
+            "lat": 51.498
+          },
+          {
+            "t": 1797224123870,
+            "id": "aka2026yrhlid",
+            "mag": 3,
+            "place": "99 km S of King Cove, Alaska",
+            "lon": -162.228,
+            "lat": 54.165
+          },
+          {
+            "t": 1797223900690,
+            "id": "pr2026348000",
+            "mag": 3.61,
+            "place": "128 km N of Isabela, Puerto Rico",
+            "lon": -67.04,
+            "lat": 19.663
+          },
+          {
+            "t": 1797222920374,
+            "id": "us7000u631",
+            "mag": 4.1,
+            "place": "2 km WNW of San Cosmo Albanese, Italy",
+            "lon": 16.393,
+            "lat": 39.595
+          },
+          {
+            "t": 1797221645612,
+            "id": "aka2026yrgbpg",
+            "mag": 2.9,
+            "place": "94 km SSE of Sand Point, Alaska",
+            "lon": -159.911,
+            "lat": 54.557
+          },
+          {
+            "t": 1797221488117,
+            "id": "aka2026yrfzhx",
+            "mag": 2.7,
+            "place": "99 km SSE of Sand Point, Alaska",
+            "lon": -159.916,
+            "lat": 54.512
+          },
+          {
+            "t": 1797220928889,
+            "id": "aka2026yrfrds",
+            "mag": 2.8,
+            "place": "62 km SSW of Nikolski, Alaska",
+            "lon": -169.304,
+            "lat": 52.443
+          },
+          {
+            "t": 1797219838401,
+            "id": "aka2026yrfbjk",
+            "mag": 2.6,
+            "place": "101 km S of King Cove, Alaska",
+            "lon": -162.276,
+            "lat": 54.151
+          },
+          {
+            "t": 1797217677988,
+            "id": "us7000u62v",
+            "mag": 4.9,
+            "place": "South Sandwich Islands region",
+            "lon": -25.096,
+            "lat": -60.339
+          },
+          {
+            "t": 1797217228349,
+            "id": "aka2026yrdlzz",
+            "mag": 3,
+            "place": "86 km SE of Chiniak, Alaska",
+            "lon": -151.102,
+            "lat": 57.169
+          },
+          {
+            "t": 1797215475457,
+            "id": "aka2026yrcqjd",
+            "mag": 2.7,
+            "place": "236 km WSW of Adak, Alaska",
+            "lon": -179.996,
+            "lat": 51.507
+          },
+          {
+            "t": 1797214907590,
+            "id": "nc75477986",
+            "mag": 2.86,
+            "place": "15 km NW of Pinnacles, CA",
+            "lon": -121.262,
+            "lat": 36.625
+          },
+          {
+            "t": 1797214665094,
+            "id": "aka2026yrcers",
+            "mag": 3.2,
+            "place": "93 km SSE of Sand Point, Alaska",
+            "lon": -160.164,
+            "lat": 54.516
+          },
+          {
+            "t": 1797214163581,
+            "id": "us7000u62m",
+            "mag": 5.2,
+            "place": "77 km ENE of Hihifo, Tonga",
+            "lon": -173.125,
+            "lat": -15.692
+          },
+          {
+            "t": 1797214065530,
+            "id": "nc75477976",
+            "mag": 2.99,
+            "place": "15 km NW of Pinnacles, CA",
+            "lon": -121.267,
+            "lat": 36.625
+          },
+          {
+            "t": 1797211445292,
+            "id": "aka2026yrajzv",
+            "mag": 2.5,
+            "place": "69 km ESE of Akutan, Alaska",
+            "lon": -164.882,
+            "lat": 53.798
+          },
+          {
+            "t": 1797210636460,
+            "id": "nc75477956",
+            "mag": 2.58,
+            "place": "1 km NNW of Redwood Valley, CA",
+            "lon": -123.207,
+            "lat": 39.27
+          },
+          {
+            "t": 1797210559508,
+            "id": "aka2026yqzxau",
+            "mag": 3.6,
+            "place": "Rat Islands, Aleutian Islands, Alaska",
+            "lon": 177.25,
+            "lat": 51.793
+          },
+          {
+            "t": 1797210320700,
+            "id": "uw714148682",
+            "mag": 2.5,
+            "place": "38 km NNE of Amboy, Washington",
+            "lon": -122.189,
+            "lat": 46.205
+          },
+          {
+            "t": 1797210272452,
+            "id": "us7000u62h",
+            "mag": 4.3,
+            "place": "50 km ENE of Maumere, Indonesia",
+            "lon": 122.619,
+            "lat": -8.403
+          },
+          {
+            "t": 1797210188350,
+            "id": "pr71541528",
+            "mag": 3.4,
+            "place": "70 km NE of Cruz Bay, U.S. Virgin Islands",
+            "lon": -64.39,
+            "lat": 18.842
+          },
+          {
+            "t": 1797210038210,
+            "id": "ci41589800",
+            "mag": 2.93,
+            "place": "8 km WSW of Manhattan Beach, CA",
+            "lon": -118.486,
+            "lat": 33.854
+          },
+          {
+            "t": 1797209629316,
+            "id": "aka2026yqzkaw",
+            "mag": 2.9,
+            "place": "168 km SSE of Unalaska, Alaska",
+            "lon": -165.48,
+            "lat": 52.503
+          },
+          {
+            "t": 1797206457994,
+            "id": "tx2026ymzafk",
+            "mag": 2.5,
+            "place": "14 km SSE of Pearsall, Texas",
+            "lon": -99.038,
+            "lat": 28.769
+          },
+          {
+            "t": 1797205873136,
+            "id": "aka2026yqxhof",
+            "mag": 2.6,
+            "place": "14 km WSW of Cohoe, Alaska",
+            "lon": -151.556,
+            "lat": 60.333
+          },
+          {
+            "t": 1797204969350,
+            "id": "us7000u628",
+            "mag": 2.7,
+            "place": "136 km W of Gold Beach, Oregon",
+            "lon": -126.06,
+            "lat": 42.246
+          },
+          {
+            "t": 1797199790202,
+            "id": "us7000u61z",
+            "mag": 5.2,
+            "place": "5 km ESE of Santa Catarina Roatina, Mexico",
+            "lon": -96.471,
+            "lat": 16.254
+          },
+          {
+            "t": 1797199579619,
+            "id": "aka2026yqtuqv",
+            "mag": 2.9,
+            "place": "8 km NNW of Minto, Alaska",
+            "lon": -149.385,
+            "lat": 65.225
+          },
+          {
+            "t": 1797199417115,
+            "id": "us7000u61x",
+            "mag": 4.6,
+            "place": "21 km ENE of Bagacay, Philippines",
+            "lon": 124.326,
+            "lat": 13.039
+          },
+          {
+            "t": 1797196400947,
+            "id": "us7000u61t",
+            "mag": 5.4,
+            "place": "73 km ENE of Dingxi, China",
+            "lon": 105.368,
+            "lat": 35.844
+          },
+          {
+            "t": 1797193895879,
+            "id": "us7000u61p",
+            "mag": 4.3,
+            "place": "52 km NW of Tomé, Chile",
+            "lon": -73.362,
+            "lat": -36.278
+          },
+          {
+            "t": 1797193879517,
+            "id": "aka2026yqqqgy",
+            "mag": 3.1,
+            "place": "93 km NNE of Dawson City, Canada",
+            "lon": -138.494,
+            "lat": 64.792
+          },
+          {
+            "t": 1797191144514,
+            "id": "us7000u61d",
+            "mag": 5.4,
+            "place": "266 km ESE of Attu Station, Alaska",
+            "lon": 176.663,
+            "lat": 51.745
+          },
+          {
+            "t": 1797186036780,
+            "id": "nc75477796",
+            "mag": 2.51,
+            "place": "10 km W of Boonville, CA",
+            "lon": -123.479,
+            "lat": 39.018
+          },
+          {
+            "t": 1797185712991,
+            "id": "us7000u616",
+            "mag": 5.1,
+            "place": "144 km ESE of Kimbe, Papua New Guinea",
+            "lon": 151.28,
+            "lat": -6.188
+          },
+          {
+            "t": 1797182533114,
+            "id": "aka2026yqkigt",
+            "mag": 2.8,
+            "place": "91 km NNW of Karluk, Alaska",
+            "lon": -154.942,
+            "lat": 58.352
+          },
+          {
+            "t": 1797181982362,
+            "id": "us7000u612",
+            "mag": 4.8,
+            "place": "150 km W of Houma, Tonga",
+            "lon": -176.743,
+            "lat": -21.274
+          },
+          {
+            "t": 1797180835190,
+            "id": "us7000u611",
+            "mag": 4.7,
+            "place": "19 km WNW of Ōtsuchi, Japan",
+            "lon": 141.713,
+            "lat": 39.461
+          }
+        ],
+        "matched_ids": [
+          "us7000u64g",
+          "aka2026ysbiiu",
+          "aka2026yrvmai",
+          "aka2026yruuue",
+          "aka2026yrupqv",
+          "aka2026yrunos",
+          "us7000u642",
+          "aka2026yrsvbb",
+          "us7000u63y",
+          "aka2026yrrlcj",
+          "us7000u63t",
+          "us7000u63r",
+          "us7000u63p",
+          "aka2026yrohei",
+          "us7000u63h",
+          "us7000u63f",
+          "us7000u63e",
+          "aka2026yrjzqc",
+          "us7000u639",
+          "aka2026yrhliy",
+          "aka2026yrhlid",
+          "pr2026348000",
+          "us7000u631",
+          "aka2026yrgbpg",
+          "aka2026yrfzhx",
+          "aka2026yrfrds",
+          "aka2026yrfbjk",
+          "us7000u62v",
+          "aka2026yrdlzz",
+          "aka2026yrcqjd",
+          "nc75477986",
+          "aka2026yrcers",
+          "us7000u62m",
+          "nc75477976",
+          "aka2026yrajzv",
+          "nc75477956",
+          "aka2026yqzxau",
+          "uw714148682",
+          "us7000u62h",
+          "pr71541528",
+          "ci41589800",
+          "aka2026yqzkaw",
+          "tx2026ymzafk",
+          "aka2026yqxhof",
+          "us7000u628",
+          "us7000u61z",
+          "aka2026yqtuqv",
+          "us7000u61x",
+          "us7000u61t",
+          "us7000u61p",
+          "aka2026yqqqgy",
+          "us7000u61d",
+          "nc75477796",
+          "us7000u616",
+          "aka2026yqkigt",
+          "us7000u612",
+          "us7000u611"
+        ],
         "raw_metadata": {
-          "generated": 1797174917000,
+          "generated": 1797335795000,
           "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_week.geojson",
           "title": "USGS Magnitude 2.5+ Earthquakes, Past Week",
           "status": 200,
           "api": "2.8.2",
-          "count": 427
+          "count": 401
         },
-        "features_length": 427,
-        "raw_bytes": 303819,
-        "raw_sha256": "f4107fbc55ffce3d6426ff822686c33cfdb02ed2e1d96d8988b67f207f4aacf2"
+        "features_length": 401,
+        "raw_bytes": 284936,
+        "raw_sha256": "a663cd8694583cc98306d01f5218bdfcdeee9eae450842501f0e0490017a6750"
+      }
+    },
+    {
+      "record_id": "live-usgs-m25-kst-today-count-2026-12-15",
+      "signal_id": "usgs-m25-kst-today-count",
+      "record_date": "2026-12-15",
+      "normalized_value": 28,
+      "unit": "건",
+      "first_fetched_at": "2026-12-15T11:56:53.111Z",
+      "last_fetched_at": "2026-12-15T11:56:53.111Z",
+      "reading": {
+        "signal_id": "usgs-m25-kst-today-count",
+        "normalized_value": 28,
+        "unit": "건",
+        "source_name": "USGS Earthquake Hazards Program · M2.5+ Earthquakes, Past 7 Days",
+        "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_week.geojson",
+        "source_time": "2026-12-15T11:56:35.000Z",
+        "fetched_at": "2026-12-15T11:56:53.111Z",
+        "record_timezone": "Asia/Seoul",
+        "record_date": "2026-12-15"
+      },
+      "evidence": {
+        "rule": "features with properties.time in [00:00 KST of record_date, fetched_at]",
+        "window_start": "2026-12-14T15:00:00.000Z",
+        "window_end": "2026-12-15T11:56:53.111Z",
+        "matched_ids": [
+          "aka2026ytqitw",
+          "us7000u6b8",
+          "aka2026ytmikp",
+          "aka2026ytljwi",
+          "us7000u6ac",
+          "us7000u6a6",
+          "us7000u6a3",
+          "us7000u69m",
+          "nc75478421",
+          "hv75084917",
+          "us7000u699",
+          "us7000u694",
+          "us7000u693",
+          "aka2026ysxgzx",
+          "aka2026ysuleb",
+          "us7000u67u",
+          "us7000u67r",
+          "aka2026ysrkdg",
+          "aka2026ysrfpj",
+          "us7000u67d",
+          "us7000u678",
+          "aka2026ysofpz",
+          "us7000u66z",
+          "us7000u66t",
+          "pr71541588",
+          "aka2026yskdsy",
+          "us7000u64m",
+          "aka2026ysdpdl"
+        ],
+        "raw_metadata": {
+          "generated": 1797335795000,
+          "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_week.geojson",
+          "title": "USGS Magnitude 2.5+ Earthquakes, Past Week",
+          "status": 200,
+          "api": "2.8.2",
+          "count": 401
+        },
+        "features_length": 401,
+        "raw_bytes": 284936,
+        "raw_sha256": "a663cd8694583cc98306d01f5218bdfcdeee9eae450842501f0e0490017a6750"
       }
     }
   ]
