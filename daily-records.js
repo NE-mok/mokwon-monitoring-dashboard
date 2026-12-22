@@ -4,7 +4,7 @@ window.T04_PRESERVED = {
   "signal_id": "usgs-m25-kst-today-count",
   "record_timezone": "Asia/Seoul",
   "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_week.geojson",
-  "exported_at": "2026-12-21T22:28:59.059Z",
+  "exported_at": "2026-12-22T20:45:59.589Z",
   "daily_readings": [
     {
       "record_id": "live-usgs-m25-kst-today-count-2026-12-13",
@@ -4114,30 +4114,299 @@ window.T04_PRESERVED = {
       "record_id": "live-usgs-m25-kst-today-count-2026-12-22",
       "signal_id": "usgs-m25-kst-today-count",
       "record_date": "2026-12-22",
-      "normalized_value": 14,
+      "normalized_value": 31,
       "unit": "건",
-      "first_fetched_at": "2026-12-21T22:28:59.059Z",
-      "last_fetched_at": "2026-12-21T22:28:59.059Z",
+      "first_fetched_at": null,
+      "last_fetched_at": "2026-12-22T14:59:59.000Z",
+      "finalized": true,
       "reading": {
         "signal_id": "usgs-m25-kst-today-count",
-        "normalized_value": 14,
+        "normalized_value": 31,
         "unit": "건",
         "source_name": "USGS Earthquake Hazards Program · M2.5+ Earthquakes, Past 7 Days",
         "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_week.geojson",
-        "source_time": "2026-12-21T22:28:14.000Z",
-        "fetched_at": "2026-12-21T22:28:59.059Z",
+        "source_time": "2026-12-22T20:45:31.000Z",
+        "fetched_at": "2026-12-22T14:59:59.000Z",
         "record_timezone": "Asia/Seoul",
         "record_date": "2026-12-22"
       },
       "evidence": {
-        "rule": "features with properties.time in [00:00 KST of record_date, fetched_at]",
+        "rule": "features with properties.time in [00:00:00, 23:59:59.999] KST of record_date",
         "window_start": "2026-12-21T15:00:00.000Z",
-        "window_end": "2026-12-21T22:28:59.059Z",
+        "window_end": "2026-12-22T14:59:59.000Z",
+        "finalized_at": "2026-12-22T20:45:59.589Z",
+        "events": [
+          {
+            "t": 1797949613778,
+            "id": "aka2026zgurkd",
+            "mag": 4.1,
+            "place": "68 km WNW of Happy Valley, Alaska",
+            "lon": -152.927,
+            "lat": 60.108
+          },
+          {
+            "t": 1797944307010,
+            "id": "nc75482006",
+            "mag": 3.35,
+            "place": "28 km WNW of Ferndale, CA",
+            "lon": -124.558,
+            "lat": 40.694
+          },
+          {
+            "t": 1797943701255,
+            "id": "us7000u7vv",
+            "mag": 4.4,
+            "place": "130 km NNE of Ruteng, Indonesia",
+            "lon": 120.911,
+            "lat": -7.519
+          },
+          {
+            "t": 1797939198465,
+            "id": "us7000u7vj",
+            "mag": 4.5,
+            "place": "203 km ESE of Ust’-Kamchatsk Staryy, Russia",
+            "lon": 165.469,
+            "lat": 55.512
+          },
+          {
+            "t": 1797934693292,
+            "id": "aka2026zgmjqz",
+            "mag": 3.7,
+            "place": "43 km S of Ivanof Bay, Alaska",
+            "lon": -159.387,
+            "lat": 55.512
+          },
+          {
+            "t": 1797932183360,
+            "id": "ci41593248",
+            "mag": 2.96,
+            "place": "3 km SE of Ontario, CA",
+            "lon": -117.598,
+            "lat": 34.035
+          },
+          {
+            "t": 1797931813456,
+            "id": "us7000u7v7",
+            "mag": 5,
+            "place": "111 km SW of Bandar Lampung, Indonesia",
+            "lon": 104.474,
+            "lat": -6.052
+          },
+          {
+            "t": 1797930793443,
+            "id": "us7000u7v5",
+            "mag": 3.9,
+            "place": "83 km NNW of Arthurs Point, New Zealand",
+            "lon": 168.242,
+            "lat": -44.296
+          },
+          {
+            "t": 1797925776775,
+            "id": "aka2026zghkyd",
+            "mag": 2.7,
+            "place": "67 km N of Petersville, Alaska",
+            "lon": -150.531,
+            "lat": 63.091
+          },
+          {
+            "t": 1797920093174,
+            "id": "us7000u7un",
+            "mag": 4.3,
+            "place": "82 km SSE of Adak, Alaska",
+            "lon": -176.384,
+            "lat": 51.153
+          },
+          {
+            "t": 1797918170246,
+            "id": "us7000u7uc",
+            "mag": 4.9,
+            "place": "41 km WSW of Carahue, Chile",
+            "lon": -73.562,
+            "lat": -38.912
+          },
+          {
+            "t": 1797914382814,
+            "id": "us7000u7u6",
+            "mag": 3.4,
+            "place": "36 km SSE of La Tirana, Chile",
+            "lon": -69.512,
+            "lat": -20.632
+          },
+          {
+            "t": 1797911210062,
+            "id": "us7000u7u1",
+            "mag": 4.7,
+            "place": "56 km ESE of Neiafu, Tonga",
+            "lon": -173.463,
+            "lat": -18.754
+          },
+          {
+            "t": 1797906041181,
+            "id": "us7000u7tr",
+            "mag": 4.5,
+            "place": "53 km WSW of Carahue, Chile",
+            "lon": -73.734,
+            "lat": -38.897
+          },
+          {
+            "t": 1797905069260,
+            "id": "hv75087882",
+            "mag": 2.49,
+            "place": "14 km E of Naalehu, Hawaii",
+            "lon": -155.443,
+            "lat": 19.075
+          },
+          {
+            "t": 1797902179029,
+            "id": "us7000u7tf",
+            "mag": 4.9,
+            "place": "176 km SE of Vilyuchinsk, Russia",
+            "lon": 160.247,
+            "lat": 51.813
+          },
+          {
+            "t": 1797898817450,
+            "id": "aka2026zfsliz",
+            "mag": 2.7,
+            "place": "60 km S of Perryville, Alaska",
+            "lon": -159.26,
+            "lat": 55.372
+          },
+          {
+            "t": 1797895550820,
+            "id": "pr71542028",
+            "mag": 2.56,
+            "place": "4 km W of Hormigueros, Puerto Rico",
+            "lon": -67.17,
+            "lat": 18.132
+          },
+          {
+            "t": 1797889446257,
+            "id": "aka2026zfnfvl",
+            "mag": 3.1,
+            "place": "110 km S of Adak, Alaska",
+            "lon": -176.356,
+            "lat": 50.898
+          },
+          {
+            "t": 1797887478666,
+            "id": "aka2026zfmdmd",
+            "mag": 3.7,
+            "place": "98 km SSW of Atka, Alaska",
+            "lon": -174.948,
+            "lat": 51.443
+          },
+          {
+            "t": 1797886599050,
+            "id": "hv75087722",
+            "mag": 2.51,
+            "place": "5 km SSW of Pāhala, Hawaii",
+            "lon": -155.493,
+            "lat": 19.151
+          },
+          {
+            "t": 1797886024311,
+            "id": "us7000u7qu",
+            "mag": 5.5,
+            "place": "54 km W of Atka, Alaska",
+            "lon": -174.999,
+            "lat": 52.217
+          },
+          {
+            "t": 1797883926778,
+            "id": "us7000u7qc",
+            "mag": 4.4,
+            "place": "9 km WSW of Quebrada del Rosario, Panama",
+            "lon": -80.817,
+            "lat": 7.678
+          },
+          {
+            "t": 1797881250289,
+            "id": "aka2026zfirrz",
+            "mag": 4.2,
+            "place": "89 km WNW of Elfin Cove, Alaska",
+            "lon": -137.702,
+            "lat": 58.571
+          },
+          {
+            "t": 1797879331717,
+            "id": "us7000u7pn",
+            "mag": 5.1,
+            "place": "Izu Islands, Japan region",
+            "lon": 141.462,
+            "lat": 29.115
+          },
+          {
+            "t": 1797877125994,
+            "id": "aka2026zfgjvw",
+            "mag": 3.3,
+            "place": "122 km SSE of Ugashik, Alaska",
+            "lon": -156.43,
+            "lat": 56.55
+          },
+          {
+            "t": 1797876809933,
+            "id": "us7000u7pb",
+            "mag": 4.3,
+            "place": "48 km NNW of La Peca, Peru",
+            "lon": -78.565,
+            "lat": -5.193
+          },
+          {
+            "t": 1797876243687,
+            "id": "aka2026zffxdc",
+            "mag": 2.5,
+            "place": "96 km S of McCarthy, Alaska",
+            "lon": -142.714,
+            "lat": 60.569
+          },
+          {
+            "t": 1797872202307,
+            "id": "us7000u7nf",
+            "mag": 4.6,
+            "place": "136 km S of Dampit, Indonesia",
+            "lon": 112.876,
+            "lat": -9.435
+          },
+          {
+            "t": 1797871985186,
+            "id": "us7000u7n8",
+            "mag": 4.9,
+            "place": "28 km W of Liuli, Tanzania",
+            "lon": 34.373,
+            "lat": -11.102
+          },
+          {
+            "t": 1797871867349,
+            "id": "us7000u7p3",
+            "mag": 3.4,
+            "place": "242 km ESE of Chiniak, Alaska",
+            "lon": -148.659,
+            "lat": 56.688
+          }
+        ],
         "matched_ids": [
+          "aka2026zgurkd",
+          "nc75482006",
+          "us7000u7vv",
+          "us7000u7vj",
+          "aka2026zgmjqz",
+          "ci41593248",
+          "us7000u7v7",
+          "us7000u7v5",
+          "aka2026zghkyd",
+          "us7000u7un",
+          "us7000u7uc",
+          "us7000u7u6",
+          "us7000u7u1",
+          "us7000u7tr",
+          "hv75087882",
+          "us7000u7tf",
+          "aka2026zfsliz",
+          "pr71542028",
           "aka2026zfnfvl",
           "aka2026zfmdmd",
           "hv75087722",
-          "hv75087717",
           "us7000u7qu",
           "us7000u7qc",
           "aka2026zfirrz",
@@ -4150,16 +4419,61 @@ window.T04_PRESERVED = {
           "us7000u7p3"
         ],
         "raw_metadata": {
-          "generated": 1797892094000,
+          "generated": 1797972331000,
           "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_week.geojson",
           "title": "USGS Magnitude 2.5+ Earthquakes, Past Week",
           "status": 200,
           "api": "2.8.2",
-          "count": 412
+          "count": 358
         },
-        "features_length": 412,
-        "raw_bytes": 292136,
-        "raw_sha256": "fcb220e754c63834a2ab199cc6d2b765f8b3e7fd768d2b3cb0f18d46fc834037"
+        "features_length": 358,
+        "raw_bytes": 254208,
+        "raw_sha256": "ac26ffe03ae4feeeb5e9bd96999c6e7e44809df78107d7d99f6678313d9c710c"
+      }
+    },
+    {
+      "record_id": "live-usgs-m25-kst-today-count-2026-12-23",
+      "signal_id": "usgs-m25-kst-today-count",
+      "record_date": "2026-12-23",
+      "normalized_value": 7,
+      "unit": "건",
+      "first_fetched_at": "2026-12-22T20:45:59.589Z",
+      "last_fetched_at": "2026-12-22T20:45:59.589Z",
+      "reading": {
+        "signal_id": "usgs-m25-kst-today-count",
+        "normalized_value": 7,
+        "unit": "건",
+        "source_name": "USGS Earthquake Hazards Program · M2.5+ Earthquakes, Past 7 Days",
+        "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_week.geojson",
+        "source_time": "2026-12-22T20:45:31.000Z",
+        "fetched_at": "2026-12-22T20:45:59.589Z",
+        "record_timezone": "Asia/Seoul",
+        "record_date": "2026-12-23"
+      },
+      "evidence": {
+        "rule": "features with properties.time in [00:00 KST of record_date, fetched_at]",
+        "window_start": "2026-12-22T15:00:00.000Z",
+        "window_end": "2026-12-22T20:45:59.589Z",
+        "matched_ids": [
+          "us7000u7y7",
+          "nc75482091",
+          "us7000u7xj",
+          "us7000u7x8",
+          "us7000u7x6",
+          "aka2026zgwbbz",
+          "us7000u7w9"
+        ],
+        "raw_metadata": {
+          "generated": 1797972331000,
+          "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_week.geojson",
+          "title": "USGS Magnitude 2.5+ Earthquakes, Past Week",
+          "status": 200,
+          "api": "2.8.2",
+          "count": 358
+        },
+        "features_length": 358,
+        "raw_bytes": 254208,
+        "raw_sha256": "ac26ffe03ae4feeeb5e9bd96999c6e7e44809df78107d7d99f6678313d9c710c"
       }
     }
   ]
