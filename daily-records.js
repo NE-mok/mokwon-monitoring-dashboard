@@ -4,7 +4,7 @@ window.T04_PRESERVED = {
   "signal_id": "usgs-m25-kst-today-count",
   "record_timezone": "Asia/Seoul",
   "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_week.geojson",
-  "exported_at": "2026-12-24T20:32:07.226Z",
+  "exported_at": "2026-12-25T20:29:09.659Z",
   "daily_readings": [
     {
       "record_id": "live-usgs-m25-kst-today-count-2026-12-13",
@@ -5275,47 +5275,377 @@ window.T04_PRESERVED = {
       "record_id": "live-usgs-m25-kst-today-count-2026-12-25",
       "signal_id": "usgs-m25-kst-today-count",
       "record_date": "2026-12-25",
-      "normalized_value": 9,
+      "normalized_value": 31,
       "unit": "건",
-      "first_fetched_at": "2026-12-24T20:32:07.226Z",
-      "last_fetched_at": "2026-12-24T20:32:07.226Z",
+      "first_fetched_at": null,
+      "last_fetched_at": "2026-12-25T14:59:59.000Z",
+      "finalized": true,
       "reading": {
         "signal_id": "usgs-m25-kst-today-count",
-        "normalized_value": 9,
+        "normalized_value": 31,
         "unit": "건",
         "source_name": "USGS Earthquake Hazards Program · M2.5+ Earthquakes, Past 7 Days",
         "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_week.geojson",
-        "source_time": "2026-12-24T20:31:37.000Z",
-        "fetched_at": "2026-12-24T20:32:07.226Z",
+        "source_time": "2026-12-25T20:29:03.000Z",
+        "fetched_at": "2026-12-25T14:59:59.000Z",
         "record_timezone": "Asia/Seoul",
         "record_date": "2026-12-25"
       },
       "evidence": {
-        "rule": "features with properties.time in [00:00 KST of record_date, fetched_at]",
+        "rule": "features with properties.time in [00:00:00, 23:59:59.999] KST of record_date",
         "window_start": "2026-12-24T15:00:00.000Z",
-        "window_end": "2026-12-24T20:32:07.226Z",
+        "window_end": "2026-12-25T14:59:59.000Z",
+        "finalized_at": "2026-12-25T20:29:09.659Z",
+        "events": [
+          {
+            "t": 1798208464987,
+            "id": "aka2026zmioau",
+            "mag": 2.7,
+            "place": "77 km E of Chiniak, Alaska",
+            "lon": -150.989,
+            "lat": 57.634
+          },
+          {
+            "t": 1798199156417,
+            "id": "us7000u8gw",
+            "mag": 5,
+            "place": "South Sandwich Islands region",
+            "lon": -27.776,
+            "lat": -56.053
+          },
+          {
+            "t": 1798195680641,
+            "id": "us7000u8gl",
+            "mag": 3.2,
+            "place": "33 km NW of Whites City, New Mexico",
+            "lon": -104.661,
+            "lat": 32.358
+          },
+          {
+            "t": 1798190196739,
+            "id": "us7000u8fv",
+            "mag": 5.1,
+            "place": "173 km ESE of Gizo, Solomon Islands",
+            "lon": 158.153,
+            "lat": -8.977
+          },
+          {
+            "t": 1798188113185,
+            "id": "aka2026zlxfyq",
+            "mag": 3.2,
+            "place": "85 km SSE of Sand Point, Alaska",
+            "lon": -160.224,
+            "lat": 54.586
+          },
+          {
+            "t": 1798187197205,
+            "id": "us7000u8fm",
+            "mag": 4.4,
+            "place": "117 km NNW of Hirara, Japan",
+            "lon": 124.76,
+            "lat": 25.748
+          },
+          {
+            "t": 1798187040158,
+            "id": "aka2026zlwqil",
+            "mag": 3.4,
+            "place": "71 km SSE of Atka, Alaska",
+            "lon": -173.739,
+            "lat": 51.617
+          },
+          {
+            "t": 1798182740770,
+            "id": "aka2026zlughb",
+            "mag": 4,
+            "place": "41 km W of Anchor Point, Alaska",
+            "lon": -152.574,
+            "lat": 59.808
+          },
+          {
+            "t": 1798177233630,
+            "id": "pr71542148",
+            "mag": 2.59,
+            "place": "4 km SW of Indios, Puerto Rico",
+            "lon": -66.845,
+            "lat": 17.96
+          },
+          {
+            "t": 1798177161580,
+            "id": "pr71542143",
+            "mag": 2.54,
+            "place": "6 km SSW of Indios, Puerto Rico",
+            "lon": -66.839,
+            "lat": 17.943
+          },
+          {
+            "t": 1798175887260,
+            "id": "pr71542128",
+            "mag": 3.02,
+            "place": "2 km SE of Maria Antonia, Puerto Rico",
+            "lon": -66.873,
+            "lat": 17.959
+          },
+          {
+            "t": 1798175182330,
+            "id": "pr71542118",
+            "mag": 2.67,
+            "place": "5 km NNE of Villalba, Puerto Rico",
+            "lon": -66.475,
+            "lat": 18.17
+          },
+          {
+            "t": 1798175010019,
+            "id": "aka2026zlpyqj",
+            "mag": 4.3,
+            "place": "297 km ESE of Attu Station, Alaska",
+            "lon": 176.878,
+            "lat": 51.44
+          },
+          {
+            "t": 1798173195640,
+            "id": "nc75483821",
+            "mag": 2.67,
+            "place": "33 km WSW of Ferndale, CA",
+            "lon": -124.651,
+            "lat": 40.511
+          },
+          {
+            "t": 1798170865430,
+            "id": "nc75483806",
+            "mag": 3.59,
+            "place": "21 km SE of Pinnacles, CA",
+            "lon": -120.961,
+            "lat": 36.406
+          },
+          {
+            "t": 1798169353181,
+            "id": "us7000u8ep",
+            "mag": 4.5,
+            "place": "93 km SSW of Atocha, Bolivia",
+            "lon": -66.677,
+            "lat": -21.666
+          },
+          {
+            "t": 1798166829136,
+            "id": "us7000u8ek",
+            "mag": 4.8,
+            "place": "17 km WSW of Orkney, South Africa",
+            "lon": 26.518,
+            "lat": -27.057
+          },
+          {
+            "t": 1798163145570,
+            "id": "pr71542103",
+            "mag": 3,
+            "place": "48 km N of Isabela, Puerto Rico",
+            "lon": -66.989,
+            "lat": 18.942
+          },
+          {
+            "t": 1798153223005,
+            "id": "us7000u8dl",
+            "mag": 4.8,
+            "place": "2 km S of Yamato, Japan",
+            "lon": 139.45,
+            "lat": 35.447
+          },
+          {
+            "t": 1798147083536,
+            "id": "aka2026zlalju",
+            "mag": 3.5,
+            "place": "230 km S of Sand Point, Alaska",
+            "lon": -160.53,
+            "lat": 53.266
+          },
+          {
+            "t": 1798139980014,
+            "id": "aka2026zkwmot",
+            "mag": 2.7,
+            "place": "113 km ENE of Ouzinkie, Alaska",
+            "lon": -150.801,
+            "lat": 58.404
+          },
+          {
+            "t": 1798137662641,
+            "id": "us7000u8ck",
+            "mag": 4.4,
+            "place": "Owen Fracture Zone region",
+            "lon": 56.636,
+            "lat": 14.214
+          },
+          {
+            "t": 1798133711036,
+            "id": "us7000u8cg",
+            "mag": 5,
+            "place": "Southwest Indian Ridge",
+            "lon": 58.418,
+            "lat": -31.281
+          },
+          {
+            "t": 1798132412595,
+            "id": "aka2026zksfaz",
+            "mag": 3.6,
+            "place": "Rat Islands, Aleutian Islands, Alaska",
+            "lon": 179.96,
+            "lat": 50.176
+          },
+          {
+            "t": 1798131597192,
+            "id": "us7000u8cb",
+            "mag": 5.1,
+            "place": "130 km S of Kokopo, Papua New Guinea",
+            "lon": 152.198,
+            "lat": -5.521
+          },
+          {
+            "t": 1798131198188,
+            "id": "aka2026zkrpnc",
+            "mag": 2.5,
+            "place": "63 km W of Ninilchik, Alaska",
+            "lon": -152.786,
+            "lat": 60.166
+          },
+          {
+            "t": 1798129433844,
+            "id": "us7000u8c3",
+            "mag": 5,
+            "place": "17 km NNE of Dharamsala, India",
+            "lon": 76.39,
+            "lat": 32.367
+          },
+          {
+            "t": 1798127932270,
+            "id": "aka2026zkpulk",
+            "mag": 2.6,
+            "place": "110 km SSW of Clarks Point, Alaska",
+            "lon": -159.428,
+            "lat": 57.957
+          },
+          {
+            "t": 1798125917666,
+            "id": "us7000u8bu",
+            "mag": 4.5,
+            "place": "western Indian-Antarctic Ridge",
+            "lon": 125.539,
+            "lat": -49.758
+          },
+          {
+            "t": 1798125890000,
+            "id": "pr71542078",
+            "mag": 2.85,
+            "place": "6 km SSW of Indios, Puerto Rico",
+            "lon": -66.842,
+            "lat": 17.937
+          },
+          {
+            "t": 1798125581506,
+            "id": "aka2026zkolzg",
+            "mag": 3.4,
+            "place": "228 km SE of Chiniak, Alaska",
+            "lon": -149.454,
+            "lat": 56.255
+          }
+        ],
         "matched_ids": [
+          "aka2026zmioau",
+          "us7000u8gw",
+          "us7000u8gl",
+          "us7000u8fv",
+          "aka2026zlxfyq",
+          "us7000u8fm",
+          "aka2026zlwqil",
+          "aka2026zlughb",
+          "pr71542148",
+          "pr71542143",
+          "pr71542128",
+          "pr71542118",
+          "aka2026zlpyqj",
+          "nc75483821",
+          "nc75483806",
+          "us7000u8ep",
+          "us7000u8ek",
+          "pr71542103",
+          "us7000u8dl",
+          "aka2026zlalju",
           "aka2026zkwmot",
           "us7000u8ck",
           "us7000u8cg",
+          "aka2026zksfaz",
           "us7000u8cb",
           "aka2026zkrpnc",
           "us7000u8c3",
           "aka2026zkpulk",
           "us7000u8bu",
-          "pr71542078"
+          "pr71542078",
+          "aka2026zkolzg"
         ],
         "raw_metadata": {
-          "generated": 1798144297000,
+          "generated": 1798230543000,
           "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_week.geojson",
           "title": "USGS Magnitude 2.5+ Earthquakes, Past Week",
           "status": 200,
           "api": "2.8.2",
-          "count": 357
+          "count": 356
         },
-        "features_length": 357,
-        "raw_bytes": 253383,
-        "raw_sha256": "cfdf180ea85d7a41a3012ec4168fecad0612e7a95df37b6f42a2b4f93b93abbf"
+        "features_length": 356,
+        "raw_bytes": 252446,
+        "raw_sha256": "68ba67118de961f536c6c7f1251407e1f3e66246d4cd45d81704a503f7570e81"
+      }
+    },
+    {
+      "record_id": "live-usgs-m25-kst-today-count-2026-12-26",
+      "signal_id": "usgs-m25-kst-today-count",
+      "record_date": "2026-12-26",
+      "normalized_value": 18,
+      "unit": "건",
+      "first_fetched_at": "2026-12-25T20:29:09.659Z",
+      "last_fetched_at": "2026-12-25T20:29:09.659Z",
+      "reading": {
+        "signal_id": "usgs-m25-kst-today-count",
+        "normalized_value": 18,
+        "unit": "건",
+        "source_name": "USGS Earthquake Hazards Program · M2.5+ Earthquakes, Past 7 Days",
+        "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_week.geojson",
+        "source_time": "2026-12-25T20:29:03.000Z",
+        "fetched_at": "2026-12-25T20:29:09.659Z",
+        "record_timezone": "Asia/Seoul",
+        "record_date": "2026-12-26"
+      },
+      "evidence": {
+        "rule": "features with properties.time in [00:00 KST of record_date, fetched_at]",
+        "window_start": "2026-12-25T15:00:00.000Z",
+        "window_end": "2026-12-25T20:29:09.659Z",
+        "matched_ids": [
+          "hv75089382",
+          "aka2026zmsvtl",
+          "pr71542213",
+          "pr71542193",
+          "pr2026359000",
+          "us7000u8iv",
+          "aka2026zmogqn",
+          "aka2026zmnweh",
+          "nc75484056",
+          "aka2026zmnpwe",
+          "aka2026zmmtgr",
+          "hv75089337",
+          "nc75484086",
+          "aka2026zmltiz",
+          "attqlyja",
+          "aka2026zmlkgb",
+          "aka2026zmkple",
+          "us7000u8i2"
+        ],
+        "raw_metadata": {
+          "generated": 1798230543000,
+          "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_week.geojson",
+          "title": "USGS Magnitude 2.5+ Earthquakes, Past Week",
+          "status": 200,
+          "api": "2.8.2",
+          "count": 356
+        },
+        "features_length": 356,
+        "raw_bytes": 252446,
+        "raw_sha256": "68ba67118de961f536c6c7f1251407e1f3e66246d4cd45d81704a503f7570e81"
       }
     }
   ]
